@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+  <!-- navbar  -->
+  <nav class="flex justify-between px-16 py-5">
+    <h1 class="font-bold text-xl">
+      Brand
+    </h1>
+
+    <div class="flex gap-4 text-gray-600">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">content</a>
+    </div>
+    <button class="bg-black text-white px-4 py-2 rounded-xl hover:bg-blue-300 hover:text-black font-semibold">Sign Up</button>
+
+  </nav>
+  <hr>
+
+
+  <!-- hero section  -->
+
+  <Section class="flex justify-between px-16 py-18 items-center">
+    <div class="max-w-md">
+      <h2 class="text-5xl font-bold">Build Something Amazing</h2>
+      <p class="text-gray-600 mt-5">Create stunning digital experiences with our modern design solutions. Transforms your ideas into reality with cutting-edge technology & innovative approaches.</p>
+      <div class="flex gap-4 mt-5">
+        <button class="bg-black text-white px-4 py-2 rounded-xl hover:bg-blue-300 hover:text-black font-semibold">Get Started<i class="fa-solid fa-arrow-right ml-2"></i></button>
+        <button class="px-4 py-2 border rounded-xl"> 🎬 Watch Demo</button>
+      </div>
+      <div class="flex gap-10 mt-7">
+        <div><span class="font-bold">10k+</span><br><span class="text-gray-600">Happy Customers</span></div>
+        <div><span class="font-bold">99%</span><br><span class="text-gray-600">Satisfaction Rate</span></div>
+        <div><span class="font-bold">24/7</span><br><span class="text-gray-600">Support</span></div>
+      </div>
+    </div>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKyxl-hHJPiq7EvUHfZzajFBunBy9Eehk2PA&s" alt="img"
+      class="w-[450px] rounded-xl">
+  </Section>
+
+
+  <!-- about section  -->
+  <section class="bg-gray-200">
+    <h2 class="font-bold text-3xl text-center">About Us</h2>
+    <p class="text-gray-600 text-center mt-5">We are team passionate designes & developers dedicated to Creating
+      exceptional digital <br> experiences that drive results.</p>
+
+    <div class="flex justify-between px-16 mt-15">
+      <div>
+        <h2 class="font-bold text-xl">Our Mission</h2>
+        <p class="text-gray-600 mt-5">
+          To empower Businesses with cutting-edge digital solutions that transform ideas <br> into reality. We believe in the power of design & technology to create <br> meaningful connenctions between brands & their audiences.
+        </p>
+        <ul class="text-gray-900 mt-5 list-disc list-inside">
+          <li>Innovation-driven approach</li>
+          <li>Client focus solution</li>
+          <li>Quality Craftmanship</li>
+
+        </ul>
+      </div>
+
+
+      <div class="flex gap-110">
+        <div>
+          <div><span class="font-bold font-xl">5+</span><br><span class="text-gray-900">Years Experiences</span></div>
+          <div class="mt-8"><span class="font-bold font-xl">50+</span><br><span class="text-gray-900">Happy Clients</span></div>
+        </div>
+
+        <div>
+          <div><span class="font-bold font-xl">200+</span><br><span class="text-gray-900">Projects Completed</span></div>
+          <div class="mt-8"><span class="font-bold font-xl">15+</span><br><span class="text-gray-900">Team Members</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Get in touch -->
+   <section class="mt-15">
+    <h2 class="font-bold text-3xl text-center">
+      Get In Touch
+    </h2>
+    <p class="text-center mt-5 text-gray-600">
+      Ready to start your next project? we'd love to hear from you. Send us a message and we'll <br> respond as soon as possible.
+    </p>
+    <div class="px-16 mt-10 flex justify-between">
+      <div>
+        <div class="flex gap-4 items-center">
+          <i class="fa-solid fa-envelope text-xl"></i>
+          <div>
+            <h1 class="pt-2 font-bold">Email</h1>
+            <p>xyz@gmail.com</p>
+          </div>
+        </div>
+
+        <div class="flex gap-4 items-center">
+          <i class="fa-solid fa-phone text-xl"></i>
+          <div>
+            <h1 class="pt-2 font-bold">Phone</h1>
+            <p>+1(555)123-4567</p>
+          </div>
+        </div>
+
+        <div class="flex gap-4 items-center">
+          <i class="fa-solid fa-location-dot text-xl"></i>
+          <div>
+            <h1 class="pt-2 font-bold">Address</h1>
+            <p>123 Business St, City, State 12345</p>
+          </div>
+        </div>
+      </div>
+
+
+      <form class="flex flex-col w-[400px]">
+        <div class="flex gap-15">
+          <input type="text" placeholder="First Name" class="border px-4 py-2 w-1/2 rounded-xl">
+          <input type="text" placeholder="Last Name" class="border px-4 py-2 w-1/2 rounded-xl">
+        </div>
+
+        <input type="email" placeholder="xyz@gmail.com" class="border px-4 py-2 rounded-xl mt-4">
+
+        <textarea class="border px-4 py-2 rounded-xl mt-4" placeholder="Tell us about your project.."></textarea>
+
+        <button class="bg-black text-white rounded-xl mt-5 p-4 hover:bg-gray-600 hover:text-black font-bold text-xl">Send Message<i class="fa-solid fa-arrow-right ml-2"></i></button>
+      </form>
+    </div>
+   </section>
+
+
+
+  <!-- footer -->
+
+  <footer class="bg-gray-300 mt-15">
+    <div class="flex justify-between px-16 py-5">
+      <div>
+        <h2 class="font-bold">Brand</h2>
+        <p class="text-gray-600">Creating exceptional experiences that <br> transform ideas into reality.</p>
+        <div class="text-black font-3xl flex gap-5 mt-4">
+          <i class="fa-brands fa-github"></i>
+          <i class="fa-brands fa-linkedin"></i>
+          <i class="fa-brands fa-twitter"></i>
+        </div>
+      </div>
+      <div>
+        <h2 class="font-bold">Quick links</h2>
+        <ul class="text-gray-600">
+          <li>Home</li>
+          <li>About</li>
+          <li>services</li>
+          <li>Contact</li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="font-bold">Services</h2>
+        <ul class="text-gray-600">
+          <li>Web Design</li>
+          <li>Development</li>
+          <li>Branding</li>
+          <li>Consulting</li>
+        </ul>
+      </div>
+    </div>
+
+
+    <div class="flex justify-between px-10">
+      <p class="text-gray-600 ">
+        @ 2025 Brand. All rights reserved.
+      </p>
+      <div class="text-gray-600 flex gap-4">
+        <a href="#">Privacy policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
